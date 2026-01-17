@@ -32,6 +32,12 @@ A curated list of notable AI coding agents available for the command line or IDE
 - **Specialization:** Multi-provider assistant with session management and LSP integration
 - **Wrapper:** No – independent tool (now succeeded by Crush)
 
+## OpenWork
+- **CLI:** None (desktop app)
+- **Remote Use:** Runs locally; connects to an OpenCode workspace/server
+- **Specialization:** Desktop GUI for OpenCode sessions, skills, plugins, templates
+- **Wrapper:** Yes – wraps OpenCode under the hood
+
 ## LLXPRT Code
 - **CLI:** `llxprt-code`
 - **Remote Use:** Supports OpenAI, Anthropic, Gemini, OpenRouter, and local models
